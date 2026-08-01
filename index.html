@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aetheria AI | Next-Gen Web Intelligence & Cloud Automation</title>
+    <meta name="description" content="A state-of-the-art responsive platform featuring an interactive fixed navigation bar with scroll and hover state transformations.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress" class="scroll-progress-bar"></div>
+
+    <!-- Fixed Interactive Navigation Bar -->
+    <header class="navbar" id="main-navbar">
+        <div class="navbar-container">
+            <!-- Brand Logo -->
+            <a href="#hero" class="brand-logo" id="nav-brand">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-atom"></i>
+                </div>
+                <span class="logo-text">AETHERIA<span class="highlight">.AI</span></span>
+            </a>
+
+            <!-- Desktop Navigation Menu Items -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#hero" class="nav-link active" data-section="hero">
+                            <i class="fa-solid fa-house nav-icon"></i>
+                            <span>Home</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#features" class="nav-link" data-section="features">
+                            <i class="fa-solid fa-bolt nav-icon"></i>
+                            <span>Features</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#showcase" class="nav-link" data-section="showcase">
+                            <i class="fa-solid fa-sliders nav-icon"></i>
+                            <span>Playground</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#pricing" class="nav-link" data-section="pricing">
+                            <i class="fa-solid fa-tags nav-icon"></i>
+                            <span>Pricing</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link" data-section="contact">
+                            <i class="fa-solid fa-envelope nav-icon"></i>
+                            <span>Contact</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Actions (Theme Toggle & CTA) -->
+            <div class="nav-actions">
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle light and dark mode">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+
+                <a href="#contact" class="btn btn-primary nav-cta">
+                    <span>Get Started</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <!-- Mobile Hamburger Menu Button -->
+                <button class="hamburger-btn" id="hamburger-toggle" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span class="badge-text">✨ AI Web Intelligence Platform v3.0</span>
+                </div>
+                <h1 class="hero-title">
+                    Accelerate Ideas With <span class="gradient-text">Next-Gen Cloud</span> Architecture
+                </h1>
+                <p class="hero-subtitle">
+                    Experience an ultra-responsive, high-performance web platform featuring glassmorphic navigation, real-time scroll state adaptation, and instant theme control.
+                </p>
+
+                <div class="hero-cta-group">
+                    <a href="#features" class="btn btn-glow">
+                        <span>Explore Features</span>
+                        <i class="fa-solid fa-compass"></i>
+                    </a>
+                    <a href="#showcase" class="btn btn-secondary">
+                        <i class="fa-solid fa-circle-play"></i>
+                        <span>Live Demo</span>
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="99.9">0</span><span class="stat-symbol">%</span>
+                        <span class="stat-label">System Uptime</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="60">0</span><span class="stat-symbol">fps</span>
+                        <span class="stat-label">Fluid Performance</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="150">0</span><span class="stat-symbol">+</span>
+                        <span class="stat-label">UI Modules</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Interactive Card Preview -->
+            <div class="hero-visual">
+                <div class="glass-card mockup-card">
+                    <div class="mockup-header">
+                        <div class="mockup-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="mockup-title">
+                            <i class="fa-solid fa-lock"></i> aetheria.cloud/analytics
+                        </div>
+                        <div class="mockup-status">
+                            <span class="status-indicator"></span> Operational
+                        </div>
+                    </div>
+                    <div class="mockup-body">
+                        <div class="mockup-nav-preview">
+                            <span class="preview-item active">Fixed Navbar</span>
+                            <span class="preview-item">Color Shifts</span>
+                            <span class="preview-item">Smooth Scroll</span>
+                        </div>
+                        <div class="mockup-content-grid">
+                            <div class="mockup-widget gradient-box">
+                                <i class="fa-solid fa-palette widget-icon"></i>
+                                <div>
+                                    <h4>Dynamic Navigation Styling</h4>
+                                    <p>Header adapts opacity, blur & active highlights on scroll.</p>
+                                </div>
+                            </div>
+                            <div class="mockup-widget accent-box">
+                                <i class="fa-solid fa-mobile-screen-button widget-icon"></i>
+                                <div>
+                                    <h4>Fully Responsive Design</h4>
+                                    <p>Optimized fluid layouts tailored for all screen sizes.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Platform Core Capabilities</span>
+                <h2 class="section-title">Engineered For Superior UX</h2>
+                <p class="section-description">
+                    Discover the interactive components and advanced styling powering this responsive web platform.
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper icon-purple">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3 class="feature-title">Dynamic Scroll Header</h3>
+                    <p class="feature-text">
+                        The navigation menu detects window scroll depth and seamlessly transitions into an elevated glass floating header with backdrop filters.
+                    </p>
+                    <div class="feature-badge">Interactive Feature</div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper icon-blue">
+                        <i class="fa-solid fa-mouse-pointer"></i>
+                    </div>
+                    <h3 class="feature-title">Micro-Hover Feedback</h3>
+                    <p class="feature-text">
+                        Menu links feature responsive indicator bars, glowing background highlights, and instant text color shifts on mouse hover.
+                    </p>
+                    <div class="feature-badge">User Experience</div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper icon-pink">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+                    <h3 class="feature-title">Active Section Observer</h3>
+                    <p class="feature-text">
+                        Uses high-performance IntersectionObserver API to highlight the reader's current page location automatically in the fixed navbar.
+                    </p>
+                    <div class="feature-badge">Smart Navigation</div>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper icon-amber">
+                        <i class="fa-solid fa-moon"></i>
+                    </div>
+                    <h3 class="feature-title">Adaptive Dark & Light Modes</h3>
+                    <p class="feature-text">
+                        Instant switching between vibrant dark and crisp light themes preserved automatically in local browser storage.
+                    </p>
+                    <div class="feature-badge">Customization</div>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper icon-emerald">
+                        <i class="fa-solid fa-mobile-button"></i>
+                    </div>
+                    <h3 class="feature-title">Mobile Glass Drawer</h3>
+                    <p class="feature-text">
+                        Responsive hamburger menu button morphing into a close icon with a smooth slide-out navigation drawer.
+                    </p>
+                    <div class="feature-badge">Mobile Ready</div>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper icon-cyan">
+                        <i class="fa-solid fa-gauge-high"></i>
+                    </div>
+                    <h3 class="feature-title">Lightning-Fast Architecture</h3>
+                    <p class="feature-text">
+                        Zero heavy dependencies. Pure HTML5, modular CSS variables, and clean vanilla JavaScript logic.
+                    </p>
+                    <div class="feature-badge">Performance</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Showcase / Playground Section -->
+    <section id="showcase" class="section showcase-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Interactive Controls</span>
+                <h2 class="section-title">Live Navigation Customizer</h2>
+                <p class="section-description">
+                    Customize and test navbar styles live right on this page!
+                </p>
+            </div>
+
+            <div class="playground-card glass-card">
+                <div class="playground-controls">
+                    <div class="control-group">
+                        <label for="blur-slider">Glass Blur Intensity (<span id="blur-val">16px</span>)</label>
+                        <input type="range" id="blur-slider" min="0" max="30" value="16" class="custom-range">
+                    </div>
+                    <div class="control-group">
+                        <label>Navbar Color Accent</label>
+                        <div class="color-picker-group">
+                            <button class="color-dot active" data-color="#6366f1" style="background: #6366f1;" title="Indigo"></button>
+                            <button class="color-dot" data-color="#ec4899" style="background: #ec4899;" title="Pink"></button>
+                            <button class="color-dot" data-color="#10b981" style="background: #10b981;" title="Emerald"></button>
+                            <button class="color-dot" data-color="#f59e0b" style="background: #f59e0b;" title="Amber"></button>
+                            <button class="color-dot" data-color="#06b6d4" style="background: #06b6d4;" title="Cyan"></button>
+                        </div>
+                    </div>
+                    <div class="control-group">
+                        <label>Navbar Style Presets</label>
+                        <div class="preset-buttons">
+                            <button class="btn btn-sm btn-outline active" id="preset-glass">Floating Glass</button>
+                            <button class="btn btn-sm btn-outline" id="preset-minimal">Minimal Clean</button>
+                            <button class="btn btn-sm btn-outline" id="preset-gradient">Vibrant Gradient</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="playground-preview">
+                    <div class="preview-header-bar">
+                        <i class="fa-solid fa-sliders"></i>
+                        <span>Live State: <strong id="current-nav-state">Default Top State</strong></span>
+                    </div>
+                    <p class="preview-instructions">
+                        Scroll up and down the page or adjust the controls above to observe how the fixed header updates dynamically!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section pricing-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Flexible Plans</span>
+                <h2 class="section-title">Simple & Transparent Pricing</h2>
+                <p class="section-description">
+                    Select the ideal plan tailored for individual creators, scaling teams, and enterprise solutions.
+                </p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Pricing Card 1 -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <p class="pricing-desc">For personal projects & learning</p>
+                        <div class="price">
+                            <span class="currency">$</span><span class="amount">0</span><span class="period">/ month</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-check"></i> Fixed Position Header</li>
+                        <li><i class="fa-solid fa-check"></i> Hover Animation States</li>
+                        <li><i class="fa-solid fa-check"></i> Responsive Mobile Layout</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Advanced Glass Blur Controls</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Custom Color Accent Themes</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline btn-full">Choose Starter</a>
+                </div>
+
+                <!-- Pricing Card 2 (Featured) -->
+                <div class="pricing-card featured">
+                    <div class="featured-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Professional</h3>
+                        <p class="pricing-desc">For developers & modern web apps</p>
+                        <div class="price">
+                            <span class="currency">$</span><span class="amount">29</span><span class="period">/ month</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-check"></i> <strong>Everything in Starter</strong></li>
+                        <li><i class="fa-solid fa-check"></i> Dynamic Scroll Header Shift</li>
+                        <li><i class="fa-solid fa-check"></i> Active Section Observer</li>
+                        <li><i class="fa-solid fa-check"></i> Dark & Light Mode Switcher</li>
+                        <li><i class="fa-solid fa-check"></i> Full Customizer Controls</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-glow btn-full">Get Professional</a>
+                </div>
+
+                <!-- Pricing Card 3 -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <p class="pricing-desc">For custom full-stack deployments</p>
+                        <div class="price">
+                            <span class="currency">$</span><span class="amount">89</span><span class="period">/ month</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-check"></i> Everything in Pro</li>
+                        <li><i class="fa-solid fa-check"></i> Full Source Code Access</li>
+                        <li><i class="fa-solid fa-check"></i> Dedicated Cloud Infrastructure</li>
+                        <li><i class="fa-solid fa-check"></i> Custom Domain Support</li>
+                        <li><i class="fa-solid fa-check"></i> 24/7 Priority Assistance</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline btn-full">Contact Enterprise</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="contact-card glass-card">
+                <div class="contact-info">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2>Let's Build Something Great</h2>
+                    <p>
+                        Have questions about our web architecture or want to collaborate on your next project? Drop us a line!
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p class="code-font">contact@aetheria.cloud</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-globe"></i></div>
+                            <div>
+                                <h4>Global Community</h4>
+                                <p>Serving developers worldwide</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                            <div>
+                                <h4>Modern Web Stack</h4>
+                                <p>Pure HTML5 • CSS3 • ES6 JavaScript</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" required placeholder="Jane Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required placeholder="jane@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" rows="4" required placeholder="Tell us about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-glow btn-full">
+                            <span>Send Message</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#hero" class="brand-logo">
+                    <div class="logo-icon"><i class="fa-solid fa-atom"></i></div>
+                    <span class="logo-text">AETHERIA<span class="highlight">.AI</span></span>
+                </a>
+                <p class="footer-text">
+                    Next-Gen Responsive Landing Page featuring an interactive, scroll-adaptive navigation menu system.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#showcase">Playground</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h4>Connect With Us</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container bottom-container">
+                <p>&copy; 2026 Aetheria AI. All rights reserved.</p>
+                <div class="repo-badge" id="copy-repo-badge" title="Click to copy site URL">
+                    <i class="fa-solid fa-link"></i>
+                    <span>URL: <strong>https://aetheria.cloud</strong></span>
+                    <i class="fa-solid fa-copy copy-icon"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Main JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
